@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Es el nombre que aparece en la pestaña-->
+    <title>Mi primera pagina web</title>
+    <!-- Aqui definimos de una vez, el estilo de la tabla-->
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <header> <!-- Cabeza-->
+        <h1 id="titulo"> Mi primer heading </h1> <!-- Titulo, el id="titulo" no es obligatorio -->
+        <h2> Hector Juan Farias Gonzalez</h2> <!-- Subtitulos (hay hasta h6)-->
+        <hr> <!-- Hacer una linea-->        
+    </header>
+    
+    <section> <!-- Secciones (cuerpo)-->
+        <h2> Textos </h2> 
+        <p>
+            La "p" es para los parrafos. Ahora bien tambien se puede <span style="color: blue;">remarcar</span> cosas.
+            Algo mas a mencionar es que si se puede <br>
+            bajar las letras
+        </p>
+        <a href="https://www.google.com">Se puede hacer un enlace en esta misma ventana</a>
+        <br>
+        <a target="_blank" href="https://www.google.com">O si prefieres abrir otra ventana</a>
+        <br>
+        <img src="Imagenes/Ave.png" />
+
+        <h2> Formularios </h2> 
+        <!-- Para los formularios, se debe definir como se hallara los links (action)-->
+        <form action="/formulario" method="post"> <!--GET= en el link se muestra las opciones, con POST, no-->
+            <!-- Esto es la forma mas basica, pero si se debe trabajar con los datos, es necesario colocarle un nombre (Name)-->
+            <label>Ingrese su nombre</label>
+            <input name="Nombre" />
+            <br>
+            <!-- Aqui relacionamos ambos, de ese modo si se aplasta en el label, tambien se acciona el input-->
+            <label for="apellido">Ingrese su apellido</label>
+            <input id="apellido" name="Apellido" />
+            <br>
+            <!-- Podemos hacer que aparezca un mensaje preeliminar en el input-->
+            <label for="direccion">Ingrese su direccion</label>
+            <input id="direccion" name="Direccion" placeholder="Direccion, por favor"/>
+            <br>
+            <!-- Podemos hacer que aparezca un texto prederteminado en el input-->
+            <label for="telefono">Ingrese su direccion</label>
+            <input id="telefono" name="Telefono" value="123456789"/>
+            <br>
+            <!-- Text area (se puede definir el numero de columnas (cols) y el de filas (rows))-->
+            <label for="comentario">Comentario</label><br>
+            <textarea cols="50" rows="10" id="comentario" name="Comentario" placeholder="Coloque un comentario"></textarea>
+            <!-- Input tiene distintos tipos (por defecto esta en text), cuando esta en submit se encarga de enviar las respuestas-->
+            <input type="submit" />
+            <br>
+            <!-- Hay botones con tres tipos (submit, reset, button) y si se quiere se puede colocar imagenes-->
+            <button type="button">Enviar</button>
+        </form>
+
+        <h2> Listas </h2> 
+        <!-- Hay 2 tipos de lsitas, las no ordenadas (ul) (son puntos) y las ordenadas (ol) (son numeros)-->
+        <ul>
+            <li>Lista 1</li>
+            <li>Lista 2</li>
+            <li>Lista 3</li>
+            <li>Lista 4</li>
+        </ul>
+        <ol>
+            <li>Lista 1</li>
+            <li>Lista 2</li>
+            <li>Lista 3</li>
+            <li>Lista 4</li>
+        </ol>
+        <!-- A las listas ordenadas, podemos definir en que numero comenzar (value) o el estilo del numero-->
+        <ol>
+            <li value="50">Lista 1</li>
+            <li>Lista 2</li>
+            <li>Lista 3</li>
+            <li>Lista 4</li>
+                <ol>
+                    <li style="list-style-type: lower-alpha;">Sub elemento 1</li>
+                    <li>Sub elemento 2</li>
+                </ol>
+        </ol>
+
+        <h2> Tablas </h2>
+        <!-- aqui se podria definir el borde (style), pero lo hicimos en head, a la vez aqui solo afectaria a la table y no al resto-->
+        <table style="width: 500px;"> 
+            <thead> <!-- cabeza de la tabla -->
+                <tr> <!--tr, define cuando comienza y termina cada columna -->
+                    <th>Producto</th> <!--como es la cabeza de la tabla va con th (negro y centrado) -->
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody> <!-- cuerpo de la tabla -->
+                <tr>
+                    <td>Pan</td> <!--como es informacion de la tabla va con td (sin negro y normal) -->
+                    <td>1.00</td>
+                </tr>
+                <tr>
+                    <td>Oso de peluche</td>
+                    <td>200.00</td>
+                </tr>
+            </tbody>
+            <tfoot> <!-- final de la tabla -->
+                <tr>
+                    <td></td>
+                    <td>201.00</td>
+                </tr>
+            </tfoot>
+        </table> 
+    </section>
+
+    <footer> <!-- Final -->
+        <hr>
+        <a href="#titulo">Volver al inico</a>
+        <a href="mailto:yelenagonzalezzarate@gmail.com">Contacteme</a>
+        <p>2025</p>
+    </footer>    
+</body>
+</html>
